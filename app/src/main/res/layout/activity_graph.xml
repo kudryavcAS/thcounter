@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="График функции y = th(x)"
+        android:textColor="#1E293B"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvPointInfo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="12dp"
+        android:gravity="center"
+        android:text="Сначала выполните расчёт на главном экране"
+        android:textColor="#DC2626"
+        android:textSize="14sp" />
+
+    <com.example.thcounter.GraphView
+        android:id="@+id/graphView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="12dp"
+        android:text="Свойства функции th(x):\n• Область определения: (-∞; +∞)\n• Область значений: (-1; 1)\n• Горизонтальные асимптоты: y = 1 и y = -1"
+        android:textColor="#334155"
+        android:textSize="14sp" />
+
+    <Button
+        android:id="@+id/btnBackFromGraph"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Назад (или свайп вправо)" />
+
+</LinearLayout>
